@@ -1,0 +1,37 @@
+{
+  "variants": {
+    "fuse=0": {
+      "model": "nuclearmod:block/nuke_small"
+    },
+    "fuse=1": {
+      "model": "nuclearmod:block/nuke_small_lit"
+    },
+    "fuse=2": {
+      "model": "nuclearmod:block/nuke_small"
+    },
+    "fuse=3": {
+      "model": "nuclearmod:block/nuke_small_lit"
+    },
+    "fuse=4": {
+      "model": "nuclearmod:block/nuke_small"
+    },
+    "fuse=5": {
+      "model": "nuclearmod:block/nuke_small_lit"
+    },
+    "fuse=6": {
+      "model": "nuclearmod:block/nuke_small"
+    },
+    "fuse=7": {
+      "model": "nuclearmod:block/nuke_small_lit"
+    },
+    "fuse=8": {
+      "model": "nuclearmod:block/nuke_small"
+    },
+    "fuse=9": {
+      "model": "nuclearmod:block/nuke_small_lit"
+    },
+    "fuse=10": {
+      "model": "nuclearmod:block/nuke_small"
+    }
+  }
+}

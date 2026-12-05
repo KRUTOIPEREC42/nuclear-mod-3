@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "nuclearmod:nuke_small",
+    "nuclearmod:nuke_bomb",
+    "nuclearmod:nuke_tsar"
+  ]
+}
